@@ -210,7 +210,7 @@ export default function UploadUrlGenerator() {
                 <div className="space-y-4">
                   <div>
                     <label className="block text-sm font-medium text-gray-700 mb-1">
-                      Upload URL (expires in 1 hour)
+                      Upload URL (expires in 12 hour)
                     </label>
                     <div className="flex items-center space-x-2">
                       <input
